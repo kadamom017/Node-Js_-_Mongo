@@ -8,7 +8,6 @@ const removeFile = (filePath) => {
   fs.unlink(path.join(__dirname, "..", filePath), () => {});
 };
 
-// GET /api/books?search=&category=&minPrice=&maxPrice=&page=&limit=
 exports.getBooks = async (req, res, next) => {
   try {
     const { search, category, minPrice, maxPrice } = req.query;
